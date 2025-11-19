@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <section class="quick-links">
+  <div class="card">
+    <h3>Tasks</h3>
+    <p>View and manage your tasks.</p>
+    <a href="{{ url_for('about') }}">Go to about</a>
+  </div>
+  <div class="card">
+    <h3>Contacts</h3>
+    <p>See your contact list.</p>
+    <a href="{{ url_for('contact') }}">Go to Contacts</a>
+  </div>
+  <div class="card">
+    <h3>Services</h3>
+    <p>Learn more about what we offer.</p>
+    <a href="{{ url_for('service') }}">Go to Services</a>
+  </div>
+</section>
+
+</body>
+</html>
